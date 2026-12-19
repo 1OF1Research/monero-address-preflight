@@ -1,0 +1,4 @@
+[package]
+name="monero-address-preflight"
+version="0.1.0"
+edition="2021"
